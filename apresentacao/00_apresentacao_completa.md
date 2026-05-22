@@ -1,3 +1,16 @@
+---
+marp: true
+theme: default
+paginate: true
+header: "BanVic | Proposta de Dados"
+footer: "Analytics Engineering — Indicium"
+style: |
+  section { font-size: 24px; }
+  h1 { color: #1a365d; }
+  h2 { color: #2c5282; }
+  table { font-size: 20px; }
+---
+
 # 🏦 Proposta de Solução de Dados — BanVic
 ### Desafio Analytics Engineering | Processo Seletivo Indicium
 
